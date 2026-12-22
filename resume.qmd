@@ -73,7 +73,7 @@ Select a role to view the full experience details.
 
 <dialog class="experience-dialog" id="experience-tri">
   <button class="experience-dialog__close" type="button" aria-label="Close experience details" data-experience-close>&times;</button>
-  <p class="portfolio-eyebrow">Fall 2025 – Summer 2026 · Cal Poly Pomona client engagement</p>
+  <p class="portfolio-eyebrow">September 2025 – August 2026 · Cal Poly Pomona client engagement</p>
   <h2>Trauma Resource Institute (TRI)</h2><h3>Digital Marketing Consultant (Graduate Capstone)</h3>
   <ul>
     <li>Analyzed Google Ad Grants campaign data and search intent to identify campaign, keyword, ad, and landing-page optimization opportunities.</li>
