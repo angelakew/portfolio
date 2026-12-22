@@ -65,9 +65,9 @@ Select a role to view the full experience details.
   <p class="portfolio-eyebrow">Nov 2026 – Present · Contract</p>
   <h2>Rhino Employee Benefits</h2><h3>Client Manager</h3>
   <ul>
-    <li>Conducted employee benefits audits by analyzing enrollment records across sources to identify discrepancies.</li>
-    <li>Documented findings by employee and coverage type, distinguishing confirmed discrepancies from items requiring verification.</li>
-    <li>Configured a new employer group's benefits in Ease, including plan options, rates, and benefit summaries.</li>
+    <li>Reconciled enrollment data across benefits administration and carrier records, identifying discrepancies by employee and coverage type.</li>
+    <li>Documented confirmed discrepancies and open verification items to support account-team follow-up and clear client communication.</li>
+    <li>Supported employer client onboarding by configuring plan options and rates in Ease and verifying benefit summaries against source documents.</li>
   </ul>
 </dialog>
 
