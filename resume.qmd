@@ -62,7 +62,7 @@ Select a role to view the full experience details.
 
 <dialog class="experience-dialog" id="experience-rhino">
   <button class="experience-dialog__close" type="button" aria-label="Close experience details" data-experience-close>&times;</button>
-  <p class="portfolio-eyebrow">Nov 2026 – Present · Contract</p>
+  <p class="portfolio-eyebrow">Nov 2026 – Present · Contract · Woodland Hills, CA</p>
   <h2>Rhino Employee Benefits</h2><h3>Client Manager</h3>
   <ul>
     <li>Reconciled enrollment data across benefits administration and carrier records, identifying discrepancies by employee and coverage type.</li>
