@@ -30,7 +30,7 @@ Select a role to view the full experience details.
 <div class="experience-grid">
   <button class="experience-card" type="button" data-experience-open="experience-rhino">
     <span class="experience-card__date">2026</span><span class="experience-card__tag">Employee Benefits</span>
-    <span class="experience-card__content"><small>Rhino Employee Benefits</small><strong>Client Manager</strong><span>Conducted employee benefits audits, analyzed enrollment records, and configured employer benefits in Ease.</span></span>
+    <span class="experience-card__content"><small>Rhino Employee Benefits</small><strong>Client Manager</strong><span>Conducted benefits audits and supported renewals, carrier quoting, and employee enrollment communications.</span></span>
     <span class="experience-card__action">View experience <b>↗</b></span>
   </button>
   <button class="experience-card experience-card--featured" type="button" data-experience-open="experience-tri">
@@ -65,9 +65,10 @@ Select a role to view the full experience details.
   <p class="portfolio-eyebrow">Nov 2026 – Present · Contract · Woodland Hills, CA</p>
   <h2>Rhino Employee Benefits</h2><h3>Client Manager</h3>
   <ul>
-    <li>Reconciled enrollment data across benefits administration and carrier records, identifying discrepancies by employee and coverage type.</li>
-    <li>Documented confirmed discrepancies and open verification items to support account-team follow-up and clear client communication.</li>
-    <li>Supported employer client onboarding by configuring plan options and rates in Ease and verifying benefit summaries against source documents.</li>
+    <li>Conducted comprehensive employee benefits audits, identifying enrollment, eligibility, billing and administrative discrepancies.</li>
+    <li>Supported renewal marketing, carrier quoting and plan comparisons.</li>
+    <li>Developed customized employee benefits communication materials and enrollment guides.</li>
+    <li>Reconciled carrier records against benefits administration platforms to support data accuracy.</li>
   </ul>
 </dialog>
 
