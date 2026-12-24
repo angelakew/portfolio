@@ -65,10 +65,10 @@ Select a role to view the full experience details.
   <p class="portfolio-eyebrow">Nov 2026 – Present · Contract · Woodland Hills, CA</p>
   <h2>Rhino Employee Benefits</h2><h3>Client Manager</h3>
   <ul>
-    <li>Conducted comprehensive employee benefits audits, identifying enrollment, eligibility, billing and administrative discrepancies.</li>
-    <li>Facilitated renewal marketing, carrier quoting and plan comparisons.</li>
-    <li>Developed customized employee benefits communication materials and enrollment guides.</li>
-    <li>Reconciled carrier records against benefits administration platforms to support data accuracy.</li>
+    <li>Conduct comprehensive benefits audits, identifying enrollment, eligibility, billing and administrative discrepancies.</li>
+    <li>Facilitate renewal marketing, carrier quoting and plan comparisons.</li>
+    <li>Develop customized benefits communication materials and enrollment guides.</li>
+    <li>Reconcile carrier records against benefits administration platforms to support data accuracy.</li>
   </ul>
 </dialog>
 
