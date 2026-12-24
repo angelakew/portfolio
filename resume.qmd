@@ -53,11 +53,6 @@ Select a role to view the full experience details.
     <span class="experience-card__content"><small>LA Pinnacle Insurance Agency</small><strong>Benefits Marketing &amp; Admin Assistant</strong><span>Supported group and individual plan administration, enrollments, terminations, and policy updates; handled claims, eligibility, and coverage requests.</span></span>
     <span class="experience-card__action">View experience <b>↗</b></span>
   </button>
-  <button class="experience-card" type="button" data-experience-open="experience-allstate">
-    <span class="experience-card__date">2018</span><span class="experience-card__tag">Insurance Administration</span>
-    <span class="experience-card__content"><small>Allstate</small><strong>Intern/Admin</strong><span>Supported policy documentation, client inquiries, office tasks, data entry, filing, and customer communication; gained insurance service experience.</span></span>
-    <span class="experience-card__action">View experience <b>↗</b></span>
-  </button>
 </div>
 
 <dialog class="experience-dialog" id="experience-rhino">
@@ -125,15 +120,6 @@ Select a role to view the full experience details.
   </ul>
 </dialog>
 
-<dialog class="experience-dialog" id="experience-allstate">
-  <button class="experience-dialog__close" type="button" aria-label="Close experience details" data-experience-close>&times;</button>
-  <p class="portfolio-eyebrow">Jun 2018 – Sep 2018 · Cerritos, CA</p>
-  <h2>Allstate</h2><h3>Intern/Admin</h3>
-  <ul>
-    <li>Supported policy documentation, client inquiries, office tasks, data entry, filing, and customer communication; gained insurance service experience.</li>
-  </ul>
-</dialog>
-
 <script>
 document.querySelectorAll('[data-experience-open]').forEach((card) => {
   card.addEventListener('click', () => document.getElementById(card.dataset.experienceOpen)?.showModal());
@@ -147,16 +133,6 @@ document.querySelectorAll('.experience-dialog').forEach((dialog) => {
 </script>
 ```
 
-## Skills
-
-```{=html}
-<div class="resume-info-grid resume-info-grid--four">
-  <article class="resume-info-card"><span>01</span><h3>Analytics</h3><p>GA4, BigQuery, SQL, R, R Shiny, Quarto, dashboards, and Looker Studio</p></article>
-  <article class="resume-info-card"><span>02</span><h3>Marketing</h3><p>Google Ads, campaign analysis, search intent, display advertising budget and timeline planning, and client reporting</p></article>
-  <article class="resume-info-card"><span>03</span><h3>Employee Benefits</h3><p>RFP coordination, renewals, benefits administration, claims and eligibility support, benchmarking, and client reporting</p></article>
-  <article class="resume-info-card"><span>04</span><h3>Platforms</h3><p>BenefitPoint, Ease, CoverageWizard, Employee Navigator, Microsoft Office, SharePoint, and Asana</p></article>
-</div>
-```
 
 ## Certifications
 
